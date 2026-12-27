@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://c44pjuf4506e8"]
+
+[ext_resource type="PackedScene" uid="uid://u333wsjow23y" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://cre2h0cd2typy" path="res://main.gd" id="2_0xm2m"]
+
+[node name="main" unique_id=1588231420 instance=ExtResource("1_ig7tw")]
+position = Vector2(0, 320)
+script = ExtResource("2_0xm2m")
+
+[node name="Camera2D" parent="Player" parent_id_path=PackedInt32Array(2058086031) index="0" unique_id=843855674]
+offset = Vector2(0, 300)
+
+[node name="UI" type="CanvasLayer" parent="." index="3" unique_id=78098637]
+
+[node name="ScoreLabel" type="Label" parent="UI" index="0" unique_id=1107562794]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 38)
+theme_override_font_sizes/font_size = 48
+text = "0"
+horizontal_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="UI" index="1" unique_id=1608493051]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "press space to jump!"
+horizontal_alignment = 1
+vertical_alignment = 1
